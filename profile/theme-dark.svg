@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">ntnyq&#39;s GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 306, Total Commits  : 9157, Total PRs: 378, Total Issues: 140, Contributed to (last year): 25</desc>
+        <desc id="descId">Total Stars Earned: 306, Total Commits  : 9214, Total PRs: 378, Total Issues: 140, Contributed to (last year): 25</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 29.371398255447755;
+        stroke-dashoffset: 29.36855571830921;
       }
     }
   
